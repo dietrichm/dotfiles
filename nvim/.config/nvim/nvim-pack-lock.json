@@ -36,14 +36,6 @@
       "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
       "src": "https://github.com/stevearc/oil.nvim"
     },
-    "plenary.nvim": {
-      "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
-      "src": "https://github.com/nvim-lua/plenary.nvim"
-    },
-    "refactoring.nvim": {
-      "rev": "179db16c5e8a7fff09065cf5780ba68798125fea",
-      "src": "https://github.com/ThePrimeagen/refactoring.nvim"
-    },
     "vim-kitty-navigator": {
       "rev": "c40c7d6181fa44fade771980952c60c1d89c28ea",
       "src": "https://github.com/knubie/vim-kitty-navigator"

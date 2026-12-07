@@ -55,14 +55,12 @@ vim.pack.add {
   'https://github.com/lewis6991/async.nvim',
   'https://github.com/lewis6991/gitsigns.nvim',
   'https://github.com/neovim/nvim-lspconfig',
-  'https://github.com/nvim-lua/plenary.nvim',
   'https://github.com/nvim-mini/mini.nvim',
   'https://github.com/nvim-treesitter/nvim-treesitter',
   'https://github.com/nvim-treesitter/nvim-treesitter-context',
   'https://github.com/nvim-treesitter/nvim-treesitter-textobjects',
   'https://github.com/stevearc/conform.nvim',
   'https://github.com/stevearc/oil.nvim',
-  'https://github.com/ThePrimeagen/refactoring.nvim',
   'https://github.com/tpope/vim-surround',
   'https://github.com/vim-test/vim-test',
 }
@@ -91,6 +89,5 @@ require('dotfiles.formatters')
 require('dotfiles.mini')
 require('dotfiles.gitsigns')
 require('dotfiles.fs')
-require('dotfiles.refactoring')
 require('dotfiles.skeletons')
 require('dotfiles.mappings')
