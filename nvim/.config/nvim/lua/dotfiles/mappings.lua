@@ -1,7 +1,6 @@
 local map = vim.keymap.set
 
 map('i', '<C-u>', '<Nop>')
-map('i', '<S-Tab>', '<Right>')
 map('n', '#', [[:setlocal hlsearch | normal! #<CR>]])
 map('n', '*', [[:setlocal hlsearch | normal! *<CR>]])
 map('n', '<C-S>', vim.lsp.buf.signature_help)
