@@ -30,51 +30,6 @@ vim.api.nvim_create_autocmd('FileType', {
   end,
 })
 
-require('nvim-treesitter-textobjects').setup {
-  select = {
-    lookahead = true,
-    include_surrounding_whitespace = false,
-    selection_modes = {
-      ['@function.outer'] = 'V',
-      ['@function.inner'] = 'V',
-      ['@parameter.outer'] = 'v',
-      ['@parameter.inner'] = 'v',
-    },
-  },
-  move = {
-    set_jumps = true,
-  },
-}
-
-local map = vim.keymap.set
-local select = require('nvim-treesitter-textobjects.select')
-local move = require('nvim-treesitter-textobjects.move')
-
-map({ 'x', 'o' }, 'af', function()
-  select.select_textobject('@function.outer', 'textobjects')
-end)
-map({ 'x', 'o' }, 'if', function()
-  select.select_textobject('@function.inner', 'textobjects')
-end)
-map({ 'x', 'o' }, 'aa', function()
-  select.select_textobject('@parameter.outer', 'textobjects')
-end)
-map({ 'x', 'o' }, 'ia', function()
-  select.select_textobject('@parameter.inner', 'textobjects')
-end)
-map({ 'n', 'x', 'o' }, ']m', function()
-  move.goto_next_start('@function.outer', 'textobjects')
-end)
-map({ 'n', 'x', 'o' }, ']M', function()
-  move.goto_next_end('@function.outer', 'textobjects')
-end)
-map({ 'n', 'x', 'o' }, '[m', function()
-  move.goto_previous_start('@function.outer', 'textobjects')
-end)
-map({ 'n', 'x', 'o' }, '[M', function()
-  move.goto_previous_end('@function.outer', 'textobjects')
-end)
-
 require('treesitter-context').setup {
   max_lines = 5,
   multiline_threshold = 1,
