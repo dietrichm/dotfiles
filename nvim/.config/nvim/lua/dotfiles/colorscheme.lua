@@ -11,8 +11,6 @@ vim.api.nvim_create_autocmd('ColorScheme', {
     hi('DiagnosticUnderlineError', { undercurl = true })
     hi('DiagnosticUnderlineHint', { underline = false })
     hi('MiniPickMatchRanges', { underline = true })
-    hi('Sneak', { link = 'Search' })
-    hi('SneakCurrent', { link = 'CurSearch' })
     hi('TreesitterContextBottom', { underline = true })
 
     if vim.o.background == 'dark' then

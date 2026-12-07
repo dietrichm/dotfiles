@@ -32,10 +32,6 @@
       "rev": "c40c7d6181fa44fade771980952c60c1d89c28ea",
       "src": "https://github.com/knubie/vim-kitty-navigator"
     },
-    "vim-sneak": {
-      "rev": "feea86adcfbf8e6b5e71fdd5f4f5736fd8819fdb",
-      "src": "https://github.com/justinmk/vim-sneak"
-    },
     "vim-test": {
       "rev": "417e78dfcac0f47b5cd2525cfaa5eb37eaf8b238",
       "src": "https://github.com/vim-test/vim-test"

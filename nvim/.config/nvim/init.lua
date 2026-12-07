@@ -50,7 +50,6 @@ end
 require('vim._core.ui2').enable()
 vim.cmd.packadd { 'cfilter', bang = true }
 vim.pack.add {
-  'https://github.com/justinmk/vim-sneak',
   'https://github.com/knubie/vim-kitty-navigator',
   'https://github.com/lewis6991/async.nvim',
   'https://github.com/lewis6991/gitsigns.nvim',
@@ -64,8 +63,6 @@ vim.pack.add {
 
 vim.g.PHP_noArrowMatching = 1
 vim.g.qf_disable_statusline = 1
-vim.g['sneak#label'] = 1
-vim.g['sneak#use_ic_scs'] = 1
 vim.g['test#neovim#start_normal'] = 1
 vim.g['test#neovim#term_position'] = 'botright 15'
 vim.g['test#strategy'] = 'neovim'
