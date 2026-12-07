@@ -1,24 +1,8 @@
-local loaded, mini_pairs = pcall(require, 'mini.pairs')
+local loaded, mini_pick = pcall(require, 'mini.pick')
 if not loaded then
   return
 end
-mini_pairs.setup {
-  mappings = {
-    ['('] = { neigh_pattern = '[^\\][%s%p]' },
-    ['['] = { neigh_pattern = '[^\\][%s%p]' },
-    ['{'] = { neigh_pattern = '[^\\][%s%p]' },
-    ['"'] = { neigh_pattern = '[^\\][%s%p]' },
-    ["'"] = { neigh_pattern = "[^\\'%a][%s%p]" },
-    ['`'] = { neigh_pattern = '[^\\`][%s%p]' },
-  },
-}
 
-local mini_extra = require('mini.extra')
-mini_extra.setup()
-
-require('mini.visits').setup()
-
-local mini_pick = require('mini.pick')
 mini_pick.setup {
   source = {
     show = mini_pick.default_show,
@@ -36,13 +20,6 @@ map('n', '<Leader>O', function()
   )
 end)
 map('n', '<Leader>b', builtin.buffers)
-map('n', '<Leader>fh', function()
-  mini_extra.pickers.oldfiles { current_dir = true }
-end)
-map('n', '<Leader>v', mini_extra.pickers.visit_paths)
-map('n', 'gO', function()
-  mini_extra.pickers.lsp { scope = 'document_symbol' }
-end)
 map('n', '<Leader>fs', function()
   local file_root = vim.fn.expand('%:t:r')
   local file_root_without_test = file_root:gsub('_test$', ''):gsub('Test$', '')
