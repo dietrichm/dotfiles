@@ -1,8 +1,6 @@
 vim.opt_local.matchpairs:remove('<:>')
 vim.bo.commentstring = '// %s'
 
-vim.keymap.set('n', 'grf', _G.PhpFields, { buf = 0 })
-
 vim.keymap.set('n', '<Leader>ft', function()
   local filename = vim.fn.expand('%:.')
   if filename:match('^src/') == nil then
