@@ -58,7 +58,6 @@ vim.pack.add {
   'https://github.com/nvim-mini/mini.nvim',
   'https://github.com/nvim-treesitter/nvim-treesitter',
   'https://github.com/nvim-treesitter/nvim-treesitter-context',
-  'https://github.com/stevearc/conform.nvim',
   'https://github.com/stevearc/oil.nvim',
   'https://github.com/tpope/vim-surround',
   'https://github.com/vim-test/vim-test',
@@ -84,7 +83,6 @@ require('dotfiles.colorscheme')
 require('dotfiles.autocmds')
 require('dotfiles.diagnostics')
 require('dotfiles.treesitter')
-require('dotfiles.formatters')
 require('dotfiles.mini')
 require('dotfiles.gitsigns')
 require('dotfiles.fs')
