@@ -6,4 +6,4 @@ vim.opt_local.spell = true
 vim.cmd.compiler('markdown')
 
 -- Wrap visual selection in link: [text](cursor).
-vim.keymap.set('v', '<Leader>cl', [[c[<C-r>"](<Esc>]], { buf = 0 })
+vim.keymap.set('v', '<Leader>cl', [[c[<C-r>"]()<Left>]], { buf = 0 })
