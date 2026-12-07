@@ -59,7 +59,6 @@ vim.pack.add {
   'https://github.com/nvim-treesitter/nvim-treesitter',
   'https://github.com/nvim-treesitter/nvim-treesitter-context',
   'https://github.com/stevearc/oil.nvim',
-  'https://github.com/tpope/vim-surround',
   'https://github.com/vim-test/vim-test',
 }
 
