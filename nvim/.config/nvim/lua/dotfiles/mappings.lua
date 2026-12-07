@@ -69,19 +69,3 @@ end)
 map('n', '<Leader>ih', function()
   vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
 end)
-
-map('ia', 'rstr', function()
-  return io.open('/dev/urandom'):read(500):gsub('[^%w]', ''):sub(0, 32)
-end, { expr = true })
-
-map('ia', 'rpwd', function()
-  return io.open('/dev/urandom'):read(500):gsub('[^%w%p]', ''):sub(0, 32)
-end, { expr = true })
-
-map('ia', 'ruuid', function()
-  return io.open('/proc/sys/kernel/random/uuid'):read()
-end, { expr = true })
-
-map('ia', 'ctime', function()
-  return tostring(os.date('%FT%T%z')):gsub('+(%d%d)(%d%d)$', '+%1:%2')
-end, { expr = true })
