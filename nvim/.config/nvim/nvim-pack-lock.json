@@ -44,10 +44,6 @@
       "rev": "179db16c5e8a7fff09065cf5780ba68798125fea",
       "src": "https://github.com/ThePrimeagen/refactoring.nvim"
     },
-    "treesj": {
-      "rev": "9f349ba62c524f065d6f43254d731ddf8319b9bf",
-      "src": "https://github.com/Wansmer/treesj"
-    },
     "vim-kitty-navigator": {
       "rev": "c40c7d6181fa44fade771980952c60c1d89c28ea",
       "src": "https://github.com/knubie/vim-kitty-navigator"

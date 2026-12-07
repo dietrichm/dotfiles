@@ -75,16 +75,6 @@ map({ 'n', 'x', 'o' }, '[M', function()
   move.goto_previous_end('@function.outer', 'textobjects')
 end)
 
-local treesj = require('treesj')
-
-treesj.setup {
-  use_default_keymaps = false,
-  max_join_length = 200,
-}
-
-map('n', 'grj', treesj.join)
-map('n', 'grs', treesj.split)
-
 require('treesitter-context').setup {
   max_lines = 5,
   multiline_threshold = 1,

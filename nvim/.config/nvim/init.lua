@@ -65,7 +65,6 @@ vim.pack.add {
   'https://github.com/ThePrimeagen/refactoring.nvim',
   'https://github.com/tpope/vim-surround',
   'https://github.com/vim-test/vim-test',
-  'https://github.com/Wansmer/treesj',
 }
 
 vim.g.PHP_noArrowMatching = 1
