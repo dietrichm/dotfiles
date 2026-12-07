@@ -90,14 +90,3 @@ require('treesitter-context').setup {
   multiline_threshold = 1,
   trim_scope = 'inner',
 }
-
-require('nvim-ts-autotag').setup {
-  aliases = {
-    gotmpl = 'html',
-  },
-  per_filetype = {
-    php = {
-      enable_close = false,
-    },
-  },
-}

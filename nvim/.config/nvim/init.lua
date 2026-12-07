@@ -66,7 +66,6 @@ vim.pack.add {
   'https://github.com/tpope/vim-surround',
   'https://github.com/vim-test/vim-test',
   'https://github.com/Wansmer/treesj',
-  'https://github.com/windwp/nvim-ts-autotag',
 }
 
 vim.g.PHP_noArrowMatching = 1
