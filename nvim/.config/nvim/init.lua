@@ -10,7 +10,6 @@ vim.g.loaded_perl_provider = 0
 vim.g.loaded_python3_provider = 0
 vim.g.loaded_ruby_provider = 0
 
-vim.opt.colorcolumn = { '+1' }
 vim.opt.complete:remove('t')
 vim.opt.completeopt = { 'menu', 'menuone', 'popup', 'noinsert', 'fuzzy' }
 vim.opt.cpoptions:append { Z = true }

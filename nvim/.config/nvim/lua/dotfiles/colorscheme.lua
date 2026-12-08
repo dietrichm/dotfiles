@@ -7,7 +7,6 @@ vim.api.nvim_create_autocmd('ColorScheme', {
       vim.api.nvim_set_hl(0, name, val)
     end
 
-    hi('ColorColumn', { link = 'CursorLine' })
     hi('DiagnosticUnderlineError', { undercurl = true })
     hi('DiagnosticUnderlineHint', { underline = false })
     hi('MiniPickMatchRanges', { underline = true })
