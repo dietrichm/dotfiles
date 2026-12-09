@@ -1,0 +1,29 @@
+---
+description: Git commit message style. Apply whenever running `git commit` (including `-m`, `--amend`, `--fixup`) or proposing a commit message.
+alwaysApply: true
+---
+
+# Git commit messages
+
+Applies to every commit message you write or propose.
+
+Title (first line):
+
+- At most **72 characters**
+- Start with an **imperative verb** (Add, Fix, Extend, Remove, Update)
+- **No articles** (a, an, the)
+- **No trailing punctuation**
+
+Body: omit it unless it really helps explain the change or its
+reasoning. Detail goes there, never in the title.
+
+```text
+# ❌ BAD
+Add a new implementation
+Adding new implementation.
+Extend the login session timeout to 30 minutes without changing the shared default
+
+# ✅ GOOD
+Add new implementation
+Extend login session timeout to 30 minutes
+```

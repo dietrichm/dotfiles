@@ -2,11 +2,15 @@ PKG = stow -v -d "$(MY_CONFIG_ROOT)" -t "$(HOME)"
 MAKEFLAGS += --no-print-directory
 
 .PHONY: all
-all: containers dig direnv git kitty nvim
+all: agents containers dig direnv git kitty nvim
 
 .PHONY: list
 list:
 	@grep -F '$$(PKG)' Makefile | grep -v @grep | awk '{print $$2;}'
+
+.PHONY: agents
+agents: env
+	$(PKG) agents
 
 .PHONY: containers
 containers: env
