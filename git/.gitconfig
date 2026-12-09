@@ -16,6 +16,8 @@
 	merged = branch -a --merged
 	no-merged = branch -a --no-merged
 	pushff = push --force-with-lease
+	stale = "!f() { git for-each-ref refs/heads --format='%(if)%(HEAD)%(then)%(else)%(refname:short) %(committerdate:unix)%(end)' | awk -v cutoff=$(date -d '2 months ago' +%s) 'NF == 2 && $2 < cutoff {print $1}'; }; f"
+	stale-remove = "!git stale | xargs -r git branch -d"
 	st = status -sb
 	stat = diff --stat
 [pull]
