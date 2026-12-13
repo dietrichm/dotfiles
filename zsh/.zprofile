@@ -7,6 +7,7 @@ path=(
     vendor/bin
     node_modules/.bin
     .venv/bin
+    $HOME/.cargo/bin
     $HOME/.deno/bin
     $HOME/.local/bin
     $HOME/.luarocks/bin

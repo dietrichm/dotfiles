@@ -1,24 +1,15 @@
-vim.lsp.config('lua_ls', {
+vim.lsp.config('emmylua_ls', {
   settings = {
-    Lua = {
-      runtime = {
-        version = 'LuaJIT',
-      },
-      diagnostics = {
-        globals = { 'vim' },
-      },
-      hint = {
-        enable = true,
-        arrayIndex = 'Disable',
-      },
+    emmylua = {
+      runtime = { version = 'LuaJIT' },
+      diagnostics = { globals = { 'vim' } },
       workspace = {
-        library = { vim.env.VIMRUNTIME },
-        checkThirdParty = false,
-      },
-      telemetry = {
-        enable = false,
+        library = {
+          vim.env.VIMRUNTIME,
+          vim.api.nvim_get_runtime_file('lua/lspconfig', false)[1],
+        },
       },
     },
   },
 })
-vim.lsp.enable('lua_ls')
+vim.lsp.enable('emmylua_ls')
