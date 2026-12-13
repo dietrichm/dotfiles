@@ -13,23 +13,6 @@ vim.api.nvim_create_autocmd('PackChanged', {
   end,
 })
 
-vim.api.nvim_create_autocmd('LspAttach', {
-  group = augroup,
-  callback = function(ev)
-    local client_id, buf = ev.data.client_id, ev.buf
-    vim.lsp.completion.enable(true, client_id, buf, {
-      autotrigger = true,
-      convert = function(item)
-        return {
-          abbr = item.label:gsub('%b()', ''),
-          menu = '',
-        }
-      end,
-    })
-    vim.keymap.set('i', '<C-Space>', vim.lsp.completion.get, { buf = buf })
-  end,
-})
-
 vim.api.nvim_create_autocmd('QuickFixCmdPost', {
   pattern = 'grep',
   group = augroup,

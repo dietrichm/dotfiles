@@ -10,6 +10,8 @@ vim.g.loaded_perl_provider = 0
 vim.g.loaded_python3_provider = 0
 vim.g.loaded_ruby_provider = 0
 
+vim.o.autocomplete = true
+vim.opt.complete:prepend('o')
 vim.opt.complete:remove('t')
 vim.o.completeopt = 'menu,menuone,popup,noinsert,fuzzy'
 vim.opt.cpoptions:append('Z')
