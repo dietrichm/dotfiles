@@ -46,7 +46,7 @@ map('n', 'q', function()
     return '<C-W>c'
   end
   if vim.bo.filetype == 'directory' then
-    return ':bd<CR>'
+    return ':e #<CR>'
   end
   return 'q'
 end, { expr = true, silent = true })
