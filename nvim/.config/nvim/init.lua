@@ -52,7 +52,6 @@ require('vim._core.ui2').enable()
 vim.cmd.packadd { 'cfilter', bang = true }
 vim.pack.add {
   'https://github.com/knubie/vim-kitty-navigator',
-  'https://github.com/lewis6991/async.nvim',
   'https://github.com/lewis6991/gitsigns.nvim',
   'https://github.com/neovim/nvim-lspconfig',
   'https://github.com/nvim-mini/mini.nvim',

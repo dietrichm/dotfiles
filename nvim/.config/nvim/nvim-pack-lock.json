@@ -1,9 +1,5 @@
 {
   "plugins": {
-    "async.nvim": {
-      "rev": "028d843a892b4920d8306216369aeee9fbcebae5",
-      "src": "https://github.com/lewis6991/async.nvim"
-    },
     "gitsigns.nvim": {
       "rev": "18afa45c4ca6dc8aaf6dacaca7559fc5c290cb48",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
