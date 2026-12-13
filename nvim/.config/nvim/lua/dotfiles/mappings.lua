@@ -35,15 +35,6 @@ map('n', '\\', function()
   vim.api.nvim_buf_clear_namespace(0, ns, 0, -1)
 end, { silent = true })
 
-map('n', 'gd', function()
-  local clients = vim.lsp.get_clients { bufnr = 0, method = 'textDocument/declaration' }
-  if #clients > 0 then
-    vim.lsp.buf.declaration()
-    return
-  end
-  vim.cmd.normal { 'gd', bang = true }
-end)
-
 map('n', 'q', function()
   if vim.bo.buftype == 'terminal' then
     return ':bd<CR>'
