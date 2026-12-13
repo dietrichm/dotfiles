@@ -15,7 +15,7 @@ vim.api.nvim_create_autocmd('ColorScheme', {
     if vim.o.background == 'dark' then
       hi('Added', { fg = 'NvimLightBlue' })
       hi('Changed', { fg = 'NvimLightYellow' })
-      hi('FloatBorder', { fg = 'NvimDarkGrey4', bg = 'NvimDarkGrey2' })
+      hi('FloatBorder', { fg = 'NvimDarkGrey4' })
       hi('MiniPickMatchRanges', { fg = 'NvimLightYellow' })
       hi('Normal', { bg = 'Black' })
       hi('NormalFloat', { bg = 'NvimDarkGrey2' })
