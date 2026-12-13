@@ -49,6 +49,9 @@ map('n', 'q', function()
   if vim.bo.filetype == 'gitsigns-blame' then
     return '<C-W>c'
   end
+  if vim.bo.filetype == 'directory' then
+    return ':bd<CR>'
+  end
   return 'q'
 end, { expr = true, silent = true })
 
