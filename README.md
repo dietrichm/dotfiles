@@ -1,7 +1,9 @@
 # 💻 dotfiles
 
-This repository contains configuration files and [Lua](https://neovim.io/doc/user/lua.html) code for my programming environment on Linux.
+This repository contains configuration files and [Lua](https://neovim.io/doc/user/lua.html) code for my working environment on Linux.
 The centrepieces of this environment are [kitty](https://sw.kovidgoyal.net/kitty/) and [Neovim](https://neovim.io/).
+
+Development (writing code and commits) happens in AI coding agents; Neovim is used for navigating and reading code.
 
 If you are looking for my Neovim config, you can find it in [`nvim/.config/nvim`](nvim/.config/nvim).
 
@@ -27,6 +29,7 @@ Depending on which [config packages](#config-packages) are installed, these depe
  * `kitty`
      * [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)
  * `nvim`
+     * [Neovim](https://neovim.io/) 0.13 or later
      * [ripgrep](https://github.com/BurntSushi/ripgrep)
      * [wl-clipboard](https://github.com/bugaevc/wl-clipboard)
      * [Tree-sitter CLI](https://github.com/nvim-treesitter/nvim-treesitter/blob/main/README.md#requirements)
@@ -45,7 +48,7 @@ If you wish to only install specific packages, pass them as additional arguments
 
 ### Updating
 
-Run `nvim +PackUpdate` to update all plugins.
+Run `nvim +packupdate` to update all plugins.
 
 ### Neovim nightly
 
