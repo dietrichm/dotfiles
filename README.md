@@ -7,6 +7,13 @@ Development (writing code and commits) happens in AI coding agents; Neovim is us
 
 If you are looking for my Neovim config, you can find it in [`nvim/.config/nvim`](nvim/.config/nvim).
 
+## Design principles
+
+ * Keep the config stable by relying on the defaults; only change what genuinely helps.
+ * Prefer builtins over plugins, and drop plugins once a builtin covers them.
+ * Keep mappings and settings minimal; remove anything redundant.
+ * Minimise visual distraction: sparse highlighting, plain dark colours, quiet statusline.
+
 ## Dependencies
 
 The following is required for installing and using these dotfiles:
