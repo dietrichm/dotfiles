@@ -63,11 +63,12 @@
 [init]
 	defaultBranch = main
 [delta]
-	color-only = true
+	navigate = true
 	plus-style = syntax midnightblue
 	plus-emph-style = syntax blue
+	side-by-side = hunk,175
 [interactive]
-	diffFilter = delta
+	diffFilter = delta --color-only
 [advice]
 	detachedHead = false
 	forceDeleteBranch = false
