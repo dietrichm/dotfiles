@@ -1,0 +1,1 @@
+../.cursor/rules/commit-messages.mdc

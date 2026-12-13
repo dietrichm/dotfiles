@@ -7,9 +7,10 @@ alwaysApply: true
 
 Applies to every commit message you write or propose.
 
+Width: **72 characters**, for the title and every body line.
+
 Title (first line):
 
-- At most **72 characters**
 - Start with an **imperative verb** (Add, Fix, Extend, Remove, Update)
 - **No articles** (a, an, the)
 - **No trailing punctuation**
