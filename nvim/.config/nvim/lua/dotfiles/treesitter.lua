@@ -5,13 +5,10 @@ end
 
 treesitter.install {
   'css',
-  'diff',
   'go',
   'gotmpl',
   'html',
   'javascript',
-  'lua',
-  'markdown',
   'php',
   'python',
   'sql',
