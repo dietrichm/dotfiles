@@ -55,12 +55,11 @@ vim.api.nvim_create_autocmd('QuickFixCmdPost', {
   end,
 })
 
----@diagnostic disable-next-line: param-type-mismatch
 vim.api.nvim_create_autocmd('TextYankPost', {
   pattern = '*',
   group = augroup,
   callback = function()
-    vim.hl.on_yank {
+    vim.hl.hl_op {
       higroup = 'Visual',
       timeout = 500,
       on_visual = false,
