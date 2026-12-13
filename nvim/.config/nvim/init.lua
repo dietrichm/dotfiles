@@ -1,5 +1,5 @@
-if vim.fn.has('nvim-0.12') ~= 1 then
-  vim.notify('This configuration requires Neovim 0.12 or later.', vim.log.levels.ERROR)
+if vim.fn.has('nvim-0.13') ~= 1 then
+  vim.notify('This configuration requires Neovim 0.13 or later.', vim.log.levels.ERROR)
   return
 end
 
