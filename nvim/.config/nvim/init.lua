@@ -33,7 +33,6 @@ vim.o.pumwidth = 20
 vim.o.ruler = false
 vim.o.scrolloff = 2
 vim.opt.shortmess:append('I')
-vim.o.showmode = true
 vim.o.signcolumn = 'yes'
 vim.o.smartcase = true
 vim.o.spelllang = 'en_gb'
