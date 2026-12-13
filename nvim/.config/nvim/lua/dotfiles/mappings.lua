@@ -18,7 +18,6 @@ map('n', '<Leader>sw', [[:silent execute 'grep! -Fw -- ' . shellescape(expand('<
 map('n', '<Leader>sW', [[:silent execute 'grep! -Fw -- ' . shellescape(expand('<cWORD>'))<CR>]], { silent = true })
 map('n', '<Leader>w', [[:setlocal wrap!<CR>]])
 map('n', '<Space>', '')
-map('n', '\\', [[:setlocal hlsearch!<CR>]], { silent = true })
 map('n', 'g#', [[:setlocal hlsearch | normal! g#<CR>]])
 map('n', 'g*', [[:setlocal hlsearch | normal! g*<CR>]])
 map('n', 'grd', vim.diagnostic.setloclist)
@@ -29,6 +28,12 @@ map('n', '}', [[:keepjumps normal! }<CR>]], { silent = true })
 map('v', '<', [[<gv]])
 map('v', '<Leader>s', [["gy :silent execute 'grep! -F -- ' . shellescape(@g)<CR>]], { silent = true })
 map('v', '>', [[>gv]])
+
+map('n', '\\', function()
+  vim.cmd.setlocal('hlsearch!')
+  local ns = vim.api.nvim_create_namespace('nvim.multicursor')
+  vim.api.nvim_buf_clear_namespace(0, ns, 0, -1)
+end, { silent = true })
 
 map('n', 'gd', function()
   local clients = vim.lsp.get_clients { bufnr = 0, method = 'textDocument/declaration' }
