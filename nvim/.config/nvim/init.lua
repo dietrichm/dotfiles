@@ -11,35 +11,35 @@ vim.g.loaded_python3_provider = 0
 vim.g.loaded_ruby_provider = 0
 
 vim.opt.complete:remove('t')
-vim.opt.completeopt = { 'menu', 'menuone', 'popup', 'noinsert', 'fuzzy' }
-vim.opt.cpoptions:append { Z = true }
-vim.opt.cursorline = true
-vim.opt.cursorlineopt = 'number'
-vim.opt.exrc = true
-vim.opt.foldlevelstart = 99
-vim.opt.grepprg = 'rg --color=never --no-heading --with-filename --line-number --column'
+vim.o.completeopt = 'menu,menuone,popup,noinsert,fuzzy'
+vim.opt.cpoptions:append('Z')
+vim.o.cursorline = true
+vim.o.cursorlineopt = 'number'
+vim.o.exrc = true
+vim.o.foldlevelstart = 99
+vim.o.grepprg = 'rg --color=never --no-heading --with-filename --line-number --column'
 vim.opt.guicursor:append('a:Cursor')
 vim.opt.guicursor:append('a:blinkon500-blinkoff500')
-vim.opt.hlsearch = false
-vim.opt.ignorecase = true
-vim.opt.linebreak = true
-vim.opt.list = true
-vim.opt.listchars = { tab = '▏ ', extends = '»', precedes = '«', trail = '·', nbsp = '␣' }
-vim.opt.number = true
-vim.opt.pummaxwidth = 100
-vim.opt.pumwidth = 20
-vim.opt.ruler = false
-vim.opt.scrolloff = 2
-vim.opt.shortmess:append { I = true }
-vim.opt.showmode = true
-vim.opt.signcolumn = 'yes'
-vim.opt.smartcase = true
-vim.opt.spelllang = 'en_gb'
-vim.opt.switchbuf = 'useopen,uselast'
-vim.opt.title = true
-vim.opt.titlestring = 'nvim ' .. vim.fs.basename(vim.env.PWD)
-vim.opt.undofile = true
-vim.opt.winborder = 'rounded'
+vim.o.hlsearch = false
+vim.o.ignorecase = true
+vim.o.linebreak = true
+vim.o.list = true
+vim.o.listchars = 'tab:▏ ,extends:»,precedes:«,trail:·,nbsp:␣'
+vim.o.number = true
+vim.o.pummaxwidth = 100
+vim.o.pumwidth = 20
+vim.o.ruler = false
+vim.o.scrolloff = 2
+vim.opt.shortmess:append('I')
+vim.o.showmode = true
+vim.o.signcolumn = 'yes'
+vim.o.smartcase = true
+vim.o.spelllang = 'en_gb'
+vim.o.switchbuf = 'useopen,uselast'
+vim.o.title = true
+vim.o.titlestring = 'nvim ' .. vim.fs.basename(vim.env.PWD)
+vim.o.undofile = true
+vim.o.winborder = 'rounded'
 
 if vim.o.statusline:sub(1, 1) ~= ' ' then
   vim.opt.statusline:prepend(' ')

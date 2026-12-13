@@ -1,9 +1,9 @@
-vim.opt_local.cursorlineopt = 'both'
-vim.opt_local.number = false
-vim.opt_local.showbreak = '    '
-vim.opt_local.signcolumn = 'auto'
-vim.opt_local.statusline = [[ %t%<%( %{get(w:, 'quickfix_title', '')}%) %=%l/%L ]]
-vim.opt_local.wrap = false
+vim.wo.cursorlineopt = 'both'
+vim.wo.number = false
+vim.wo.showbreak = '    '
+vim.wo.signcolumn = 'auto'
+vim.wo.statusline = [[ %t%<%( %{get(w:, 'quickfix_title', '')}%) %=%l/%L ]]
+vim.wo.wrap = false
 
 local is_loclist = vim.fn.getwininfo(vim.api.nvim_get_current_win())[1].loclist == 1
 local function nmap(lhs, rhs)
