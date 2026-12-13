@@ -3,6 +3,7 @@ local map = vim.keymap.set
 map('i', '<C-u>', '<Nop>')
 map('n', '#', [[:setlocal hlsearch | normal! #<CR>]])
 map('n', '*', [[:setlocal hlsearch | normal! *<CR>]])
+map('n', '-', '<Plug>(nvim-dir-up)')
 map('n', '<C-S>', vim.lsp.buf.signature_help)
 map('n', '<Leader>da', [[:%bd<CR>]])
 map('n', '<Leader>m', [[:silent lmake %<CR>]], { silent = true })
