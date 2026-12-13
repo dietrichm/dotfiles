@@ -39,6 +39,7 @@ vim.o.switchbuf = 'useopen,uselast'
 vim.o.title = true
 vim.o.titlestring = 'nvim ' .. vim.fs.basename(vim.env.PWD)
 vim.o.undofile = true
+vim.o.updatetime = 300
 vim.o.winborder = 'rounded'
 
 if vim.o.statusline:sub(1, 1) ~= ' ' then
