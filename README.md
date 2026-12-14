@@ -57,11 +57,6 @@ If you wish to only install specific packages, pass them as additional arguments
 
 Run `nvim +packupdate` to update all plugins.
 
-### Neovim nightly
-
-Nightly versions of Neovim can be downloaded as `~/bin/nvim` using `update-nvim-nightly`.
-This requires [gh](https://cli.github.com/) to be installed.
-
 ## Custom configuration
 
 ### zsh

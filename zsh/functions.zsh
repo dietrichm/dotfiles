@@ -8,10 +8,6 @@ pdfcompress() {
     ls -lh "$1" "$2"
 }
 
-update-nvim-nightly() {
-    make -C "$MY_CONFIG_ROOT" $0
-}
-
 cpj() {
     command -v fzf >/dev/null || { echo "cpj: requires fzf" >&2; return 1 }
 

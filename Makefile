@@ -48,19 +48,6 @@ lint:
 	luacheck -q .
 	stylua --check --allow-hidden .
 
-.PHONY: update-nvim-nightly
-update-nvim-nightly:
-	gh \
-		--repo neovim/neovim \
-		release download nightly \
-		--pattern nvim-linux-x86_64.appimage \
-		--output ~/bin/nvim-new
-	mv --backup=numbered ~/bin/nvim-new ~/bin/nvim
-	chmod u+x ~/bin/nvim
-	ls -1v ~/bin/nvim.~*~ | head -n -5 | xargs -r rm
-	@echo
-	@~/bin/nvim --version
-
 .PHONY: nvim-configs.tar.gz
 nvim-configs.tar.gz: ROOT ?= $(HOME)/repos
 nvim-configs.tar.gz: FILES = $(shell find $(ROOT) -name .nvimrc -o -name .nvim.lua)
