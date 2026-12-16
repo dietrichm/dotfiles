@@ -1,0 +1,18 @@
+---
+description: Use Podman instead of Docker for all container tasks. Apply whenever running containers, running commands on them, or checking their status, even when Docker is installed.
+alwaysApply: true
+---
+
+# Podman over Docker
+
+Always favour Podman (and Podman Compose) over Docker and Docker Compose,
+even when Docker is installed.
+
+- Run containers with `podman run`, not `docker run`
+- Use `podman ps`, `podman exec`, `podman logs`, `podman stop`, etc. for
+  commands on containers and checking their status, never the `docker`
+  equivalents
+- Use `podman compose` instead of `docker compose` / `docker-compose`
+- Manage images, volumes, and networks with `podman`, not `docker`
+
+Only use Docker when explicitly asked to.
