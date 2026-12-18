@@ -1,0 +1,12 @@
+---
+description: Copy text to the clipboard with wl-copy, formatted as Markdown unless the user asks for another format. Apply whenever asked to copy text to the clipboard.
+alwaysApply: true
+---
+
+# Clipboard copies
+
+When asked to copy text to the clipboard, use `wl-copy` (wl-clipboard for
+Wayland), which is installed on this machine.
+
+Copy the text as Markdown unless the user asks for another format, such as
+plain text: bullet points use `*`, headings use `#`, and so on.

@@ -37,3 +37,11 @@ even when Docker is installed.
 - Manage images, volumes, and networks with `podman`, not `docker`
 
 Only use Docker when explicitly asked to.
+
+# Clipboard copies
+
+When asked to copy text to the clipboard, use `wl-copy` (wl-clipboard for
+Wayland), which is installed on this machine.
+
+Copy the text as Markdown unless the user asks for another format, such as
+plain text: bullet points use `*`, headings use `#`, and so on.
